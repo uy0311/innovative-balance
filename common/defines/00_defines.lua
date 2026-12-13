@@ -2535,6 +2535,8 @@ NAI = {
 
 	DAYS_BETWEEN_CHECK_BEST_DOCTRINE = 30;       -- Recalculate desired best doctrine to unlock with this many days inbetween.
 	DAYS_BETWEEN_CHECK_BEST_TEMPLATE = 7;       -- Recalculate desired best template to upgrade with this many days inbetween.
+	DIVISION_TEMPLATE_DIRECT_MATCH = true,      -- If true, AI builds the scripted target template in one step. If false, AI changes one subunit at a time (old system).
+	DIVISION_TEMPLATE_XP_COST_FACTOR = 0.5,     -- Multiplier on army XP cost of division template changes for AI-controlled countries.
 	DAYS_BETWEEN_CHECK_BEST_EQUIPMENT = 7;      -- Recalculate desired best equipment to upgrade with this many days inbetween.
 
 	UNLOCK_SPIRIT_AI_WILL_DO_FACTOR = 20,              -- Factor for scripted ai_will_do value
@@ -3013,6 +3015,8 @@ NAI = {
 
 	AI_FRACTION_OF_FIGHTERS_RESERVED_FOR_INTERCEPTION = 0.25,	--Percentage of fighters we reserve for interception vs AS
 	MAX_AIR_REGIONS_TO_CARE_ABOUT = 6,							-- Number of regions we'll consider when trying to split planes a bit. Split is NOT equal, just a guide, leftovers still applied elsewhere if needed
+	MAX_AIR_WINGS_RELEASED_PER_UPDATE = 1,						-- Max wings per mission a region frees up per air AI update when it holds more planes than its allowed
+	AIR_WING_UNDERSTRENGTH_RATIO_FOR_REQUESTS = 0.7,			-- An air wing with fewer planes than this share of its size covers only half its size of a region's mission request
 
 	ENEMY_PASSING_THROUGH_PLANES_PER_BOMBER_NAVAL_REGION = 0.15,		-- Amount of planes we assign to intercept enemies en-route to a location over a sea region
 	ENEMY_PASSING_THROUGH_PLANES_PER_FIGHTER_NAVAL_REGION = 0.15,		-- Amount of planes we assign to intercept enemies en-route to a location over a sea region
@@ -3249,7 +3253,10 @@ NAI = {
 	MONTHS_TO_FILL_FUEL_BUFFER_WITH_OIL_REQUESTS_IN_PEACE_TIME = 10.0,      -- in peace time, coutries will try to fill their buffer in this duration and trade for oil if necesarry
 
 	FUEL_CONSUMPTION_MULT_FOR_FUEL_SAVING_MODE = 0.25,				-- fuel consumptions will be limited by this ratio in fuel saving mode
-	FUEL_CONSUMPTION_MULT_REGULAR_FUEL_MODE = 1.0,					-- fuel consumptions will be limited by this ratio in regular fuel mode
+	FUEL_CONSUMPTION_MULT_REGULAR_FUEL_MODE = 1.0,					-- fuel consumptions will be limited by this ratio in regular fuel mode, at or below FUEL_RATIO_FOR_REGULAR_FUEL_MODE_MULT
+	FUEL_CONSUMPTION_MULT_REGULAR_FUEL_MODE_HIGH = 1.5,				-- regular fuel mode ratio at or above FUEL_RATIO_FOR_REGULAR_FUEL_MODE_MULT_HIGH, lerped in between
+	FUEL_RATIO_FOR_REGULAR_FUEL_MODE_MULT = 0.4,					-- fuel ratio (fuel / wanted max fuel) where the regular mode ratio starts rising
+	FUEL_RATIO_FOR_REGULAR_FUEL_MODE_MULT_HIGH = 0.8,					-- fuel ratio where the regular mode ratio reaches FUEL_CONSUMPTION_MULT_REGULAR_FUEL_MODE_HIGH
 	FUEL_CONSUMPTION_MULT_AGRESSIVE_FUEL_MODE = 3.0,				-- fuel consumptions will be limited by this ratio in aggressive fuel usage mode
 
 	DAYS_FUEL_REMAINING_TO_ENTER_FUEL_SAVING_MODE = 30,				-- countries will enter fuel saving mode if they will be out of fuel in this number of days and their fuel ratio is below next define
@@ -3404,6 +3411,7 @@ NAI = {
 
 	AI_UPDATE_ROLES_FREQUENCY_HOURS = 48;               -- Update the roles for a country AI this often (affects performance)
 	AI_NAVAL_GOALS_UPDATE_FREQUENCY_DAYS = 7;  -- Regenerate naval AI objectives this often in days (affects performance)
+	AI_CONVOY_COUNT_CACHE_REBUILD_INTERVAL_HOURS = 20;  -- Recount the convoys per strategic region the naval AI raids this often (affects performance)
 
 	UPDATE_SUPPLY_BOTTLENECKS_FREQUENCY_HOURS = 168;     -- Check for and try to fix supply bottlenecks this often. (168 hours = 1 week)
 	FIX_SUPPLY_BOTTLENECK_SATURATION_THRESHOLD = 0.85;  -- Try to fix supply bottlenecks if supply node saturation exceeds this value.

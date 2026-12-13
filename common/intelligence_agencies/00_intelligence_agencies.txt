@@ -1,0 +1,9 @@
+# Innova: intelligence system is not used (agency creation is blocked in defines NOperatives).
+# Minimal definition: one generic agency taken from vanilla 1.20.2 (GFX_intelligence_agency_logo_generic_1).
+
+intelligence_agency = {
+	picture = GFX_intelligence_agency_logo_generic_1
+	names = { "Rooke" }
+	available = { always = yes }
+	default = { always = yes }
+}
