@@ -1,0 +1,138 @@
+# Innova: intelligence system is not used. Minimal skeleton: branch names, upgrade names, pictures and level counts kept from vanilla 1.20.2; all effects, triggers and modifiers removed, AI weight 0.
+
+branch_intelligence = {
+	upgrade_economy_civilian = {
+		picture = GFX_agency_economy_department
+		frame = GFX_upgrade_frame_economy
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_army_department = {
+		picture = GFX_agency_army_department
+		frame = GFX_upgrade_frame_army
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_naval_department = {
+		picture = GFX_agency_naval_department
+		frame = GFX_upgrade_frame_naval
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_airforce_department = {
+		picture = GFX_agency_airforce_department
+		frame = GFX_upgrade_frame_airforce
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+}
+
+branch_defense = {
+	upgrade_passive_defense = {
+		picture = GFX_agency_defense_department
+		frame = GFX_upgrade_frame_defense
+		ai_will_do = { factor = 0 }
+		level = { }
+		level = { }
+		level = { }
+		level = { }
+	}
+	upgrade_anti_partisan = {
+		picture = GFX_agency_anti_partisan
+		ai_will_do = { factor = 0 }
+		level = { }
+		level = { }
+	}
+}
+
+branch_operation = {
+	upgrade_blueprint_stealing = {
+		picture = GFX_agency_steal_blueprints
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_portable_radios = {
+		picture = GFX_agency_portable_radios
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_invisible_ink = {
+		picture = GFX_agency_invisible_ink
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_plastic_explosives = {
+		picture = GFX_agency_plastic_explosives
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_suicide_pills = {
+		picture = GFX_agency_suicide_pills
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+}
+
+branch_operative = {
+	upgrade_training_centers = {
+		picture = GFX_agency_localized_training_center
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_commando_training = {
+		picture = GFX_agency_commando_training
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_interrogation_techniques = {
+		picture = GFX_agency_interrogation_techniques
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_diplo_training = {
+		picture = GFX_agency_diplomatic_training
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_psycho_warfare = {
+		picture = GFX_agency_psychological_warfare
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+}
+
+branch_crypto = {
+	upgrade_form_department = {
+		picture = GFX_agency_form_department
+		frame = GFX_upgrade_frame_form
+		ai_will_do = { factor = 0 }
+		level = { }
+	}
+	upgrade_decryption_boost = {
+		picture = GFX_agency_decryption_boost_1
+		ai_will_do = { factor = 0 }
+		level = { }
+		level = { }
+	}
+	upgrade_decryption_boost_2 = {
+		picture = GFX_agency_decryption_boost_2
+		ai_will_do = { factor = 0 }
+		level = { }
+		level = { }
+		level = { }
+	}
+	upgrade_crypto_strength = {
+		picture = GFX_agency_cryptology_2
+		ai_will_do = { factor = 0 }
+		level = { }
+		level = { }
+	}
+	upgrade_crypto_strength_2 = {
+		picture = GFX_agency_cryptology_1
+		ai_will_do = { factor = 0 }
+		level = { }
+		level = { }
+		level = { }
+	}
+}
+

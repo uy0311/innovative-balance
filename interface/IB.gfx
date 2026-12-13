@@ -719,4 +719,12 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 
+	#fighter_interceptor sub-unit texticon (reuses vanilla fighter icon)
+	spriteType = {
+		name = "GFX_unit_fighter_interceptor_icon_small"
+		texturefile = "gfx/texticons/unit_air_fighter_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
 }

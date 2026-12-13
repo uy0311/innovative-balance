@@ -8,7 +8,7 @@ equipment_modules = {
 	concept_fighter = {
 		abbreviation = "concept_fighter"
 		category = light_plane_concept
-		sfx = light_plane_concept_fighter
+		sfx = sfx_ui_sd_module_engine
 		add_equipment_type = fighter
 		
 		allow_mission_type = {
@@ -105,7 +105,7 @@ equipment_modules = {
 	concept_interception = {
 		abbreviation = "concept_interception"
 		category = light_plane_concept
-		sfx = light_plane_concept_interception
+		sfx = sfx_ui_sd_module_engine
 		add_equipment_type = interceptor
 		
 		allow_mission_type = {
@@ -213,7 +213,7 @@ equipment_modules = {
 	concept_cas = {
 		abbreviation = "concept_cas"
 		category = light_plane_concept
-		sfx = light_plane_concept_cas
+		sfx = sfx_ui_sd_module_engine
 		add_equipment_type = cas
 
 		allowed_module_categories = {
@@ -299,7 +299,7 @@ equipment_modules = {
 	concept_naval_bomber = {
 		abbreviation = "concept_naval_bomber"
 		category = light_plane_concept
-		sfx = light_plane_concept_naval_bomber
+		sfx = sfx_ui_sd_module_engine
 		add_equipment_type = naval_bomber
 
 		allowed_module_categories = {
@@ -385,7 +385,7 @@ equipment_modules = {
 	concept_heavy_fighter = {
 		abbreviation = "concept_heavy_fighter"
 		category = medium_plane_concept
-		sfx = medium_plane_concept_heavy_fighter
+		sfx = sfx_ui_sd_module_engine
 		add_equipment_type = heavy_fighter
 
 		allow_mission_type = {
@@ -482,7 +482,7 @@ equipment_modules = {
 	concept_tactical_bomber = {
 		abbreviation = "concept_tactical_bomber"
 		category = medium_plane_concept
-		sfx = medium_plane_concept_tactical_bomber
+		sfx = sfx_ui_sd_module_engine
 		add_equipment_type = tactical_bomber
 
 		allowed_module_categories = {
@@ -568,7 +568,7 @@ equipment_modules = {
 	concept_scout_plane = {
 		abbreviation = "concept_scout_plane"
 		category = medium_plane_concept
-		sfx = medium_plane_concept_scout_plane
+		sfx = sfx_ui_sd_module_engine
 		add_equipment_type = scout_plane
 
 		allow_mission_type = {
@@ -668,7 +668,7 @@ equipment_modules = {
 	concept_strategic_bomber = {
 		abbreviation = "concept_strategic_bomber"
 		category = large_plane_concept
-		sfx = large_plane_concept_strategic_bomber
+		sfx = sfx_ui_sd_module_engine
 		add_equipment_type = strategic_bomber
 
 
@@ -756,7 +756,7 @@ equipment_modules = {
 	concept_maritime_patrol_plane = {
 		abbreviation = "concept_maritime_patrol_plane"
 		category = large_plane_concept
-		sfx = large_plane_concept_maritime_patrol_plane
+		sfx = sfx_ui_sd_module_engine
 		add_equipment_type = maritime_patrol_plane
 
 
