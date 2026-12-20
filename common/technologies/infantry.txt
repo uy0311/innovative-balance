@@ -1376,11 +1376,16 @@ technologies = {
 			custom_effect_tooltip = tcl_cat_armored_cars_tt
 		}
 
+		path = {
+			leads_to_tech = armored_car2
+			research_cost_coeff = 1
+		}
+
 		research_cost = 0
 		start_year = 1914
 		folder = {
 			name = infantry_folder
-			position = { x = 3 y = @1924 }
+			position = { x = 4 y = @1924 }
 		}
 		
 		categories = {
@@ -1415,15 +1420,26 @@ technologies = {
 	armored_car2 = {
 
 		enable_equipments = {
-			armored_car_equipment_1
+			armored_car_tank_chassis_2
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = tcl_cat_armored_cars_tt
+		}
+
+		dependencies = {
+			armored_car1 = 1
 		}
 
 		research_cost = 2
-		start_year = 1940
+		start_year = 1943
+		folder = {
+			name = infantry_folder
+			position = { x = 4 y = @1943 }
+		}
 		
 		categories = {
 			motorized_equipment
-			armor
 			cat_armored_cars
 		}
 		

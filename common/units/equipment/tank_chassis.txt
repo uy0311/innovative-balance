@@ -25,6 +25,7 @@ equipments = {
 				required = yes
 				allowed_module_categories = {
 					tank_light_turret_type
+					tank_light_three_man_turret_type
 				}
 			}
 			suspension_type_slot = {
@@ -151,6 +152,7 @@ equipments = {
 				required = yes
 				allowed_module_categories = {
 					tank_light_turret_type
+					tank_light_three_man_turret_type
 				}
 			}
 			suspension_type_slot = {
@@ -213,6 +215,7 @@ equipments = {
 				required = yes
 				allowed_module_categories = {
 					tank_light_turret_type
+					tank_light_three_man_turret_type
 				}
 			}
 			suspension_type_slot = {
@@ -275,6 +278,7 @@ equipments = {
 				required = yes
 				allowed_module_categories = {
 					tank_light_turret_type
+					tank_light_three_man_turret_type
 				}
 			}
 			suspension_type_slot = {
@@ -351,6 +355,7 @@ equipments = {
 				required = yes
 				allowed_module_categories = {
 					tank_light_turret_type
+					tank_light_three_man_turret_type
 					tank_light_turret_type_C1
 				}
 			}
@@ -1911,19 +1916,11 @@ equipments = {
 			
 
 		module_count_limit = {
-			module = tank_light_three_man_tank_turret
-			count < 1
-		}
-		module_count_limit = {
 			module = tank_light_fixed_superstructure_turret
 			count < 1
 		}
 		module_count_limit = {
 			module = tank_light_fixed_superstructure_turret_1
-			count < 1
-		}
-		module_count_limit = {
-			module = tank_light_three_man_tank_turret_mg
 			count < 1
 		}
 	
@@ -2016,6 +2013,7 @@ equipments = {
 	armored_car_tank_chassis_1 = {
 		abbreviation = "ac0"
 		derived_variant_name = light_tank_equipment_1
+		visual_level = 0
 		year = 1936
 		archetype = armored_car_tank_chassis
 		priority = 2000
@@ -2024,6 +2022,84 @@ equipments = {
 			tank_reliability_upgrade
 		}
 		module_slots = inherit
+	}
+
+	armored_car_tank_chassis_2 = {
+		abbreviation = "ac1"
+		derived_variant_name = light_tank_equipment_2
+		visual_level = 1
+		year = 1943
+		parent = armored_car_tank_chassis_1
+		archetype = armored_car_tank_chassis
+		priority = 2000
+
+		module_slots = {
+			main_armament_slot = {
+				required = yes
+				allowed_module_categories = {
+					tank_flamethrower
+				}
+			}
+
+			turret_type_slot = {
+				required = yes
+				allowed_module_categories = {
+					tank_light_turret_type
+					tank_light_three_man_turret_type
+				}
+			}
+
+			suspension_type_slot = {
+				required = yes
+				allowed_module_categories = {
+					tank_non_tracked_suspension_type
+				}
+			}
+
+			armor_type_slot = {
+				required = yes
+				allowed_module_categories = {
+					tank_armor_type
+				}
+			}
+
+			engine_type_slot = {
+				required = yes
+				allowed_module_categories = {
+					tank_engine_type
+				}
+			}
+
+			special_type_slot_1 = {
+				required = no
+				allowed_module_categories = {
+					tank_special_module
+				}
+			}
+
+			special_type_slot_2 = {
+				required = no
+				allowed_module_categories = {
+					tank_special_module
+				}
+			}
+
+			special_type_slot_3 = {
+				required = no
+				allowed_module_categories = {
+					tank_special_module
+				}
+			}
+		}
+
+		build_cost_ic = 3.5
+		maximum_speed = 6.0
+		reliability = 0.80
+		armor_value = 30
+		hardness = 0.85
+		resources = {
+			steel = 1
+		}
 	}
 
 	###################################
@@ -2054,6 +2130,7 @@ equipments = {
 				required = yes
 				allowed_module_categories = {
 					tank_light_turret_type
+					tank_light_three_man_turret_type
 				}
 			}
 			suspension_type_slot = {

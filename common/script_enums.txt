@@ -373,6 +373,7 @@ script_enum_equipment_bonus_type = {
 	#IB_armored_car_tank
 	armored_car_tank_chassis
 	armored_car_tank_chassis_1
+	armored_car_tank_chassis_2
 	
 	train_equipment
 	train_equipment_1

@@ -181,6 +181,12 @@ spriteTypes = {
 	}
 
 	spriteType = { #module_category_icon
+		name = "GFX_EMI_tank_light_three_man_turret_type"
+		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_light_three_man_turret.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = { #module_category_icon
 		name = "GFX_EMI_tank_light_turret_type_C1"
 		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_light_turret_type_C1.dds"
 		legacy_lazy_load = no
