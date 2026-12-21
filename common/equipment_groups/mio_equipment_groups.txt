@@ -48,6 +48,7 @@ mio_cat_eq_all_tank_armors = { #Includes Super Heavy Tank Chassis
 		modern_tank_chassis_1
 		super_heavy_tank_chassis_1
 		armored_car_tank_chassis_1
+		armored_car_tank_chassis_2
 		
 		light_tank_flame_chassis
 		medium_tank_flame_chassis

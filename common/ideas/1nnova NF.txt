@@ -406,6 +406,7 @@ ideas = {
 				cat_light_armor = 0.80
 				cat_medium_armor = 0.80
 				cat_heavy_armor = 0.80
+				cat_armored_cars = 0.80
 			}
 
 		}
